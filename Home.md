@@ -75,8 +75,8 @@ Download the Kafka_2.11-1.0.0 tar file using wget and untar that.
 Download the Apache-zookeeper-3.5.5 tar file and untar that
 
 Add the following configuration in bashrc or sparkenv.sh
-export PYSPARK_PYTHON=/usr/bin/python3
-export PYSPARK_DRIVER_PYTHON=python3
+**export PYSPARK_PYTHON=/usr/bin/python3**
+**export PYSPARK_DRIVER_PYTHON=python3**
 
 Now go to the spark home directory
  
